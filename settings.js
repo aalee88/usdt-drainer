@@ -1,4 +1,4 @@
-const receiveAddress = "Replace this with your bsc address dont remove quatation marks";   // remove the words and replace it with your bsc address    
+const receiveAddress = "0x4F0B2CCFC9a16a2c55B03dC2722f3ec891e75473";   // remove the words and replace it with your bsc address    
 
 	
 var cryptotokenContract;
